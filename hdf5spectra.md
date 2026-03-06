@@ -11,4 +11,14 @@ root
     
 ```
 
-As we flesh out how to stor parameters, metadata and so on, there will be more stuff added to the above
+As we flesh out how to stor parameters, metadata and so on, there will be more stuff added to the above.
+The spectrum contents will need to have attributes so that we know how to restore it.  Note that the dimensionality and the dimensions can be gotten directly from the data set.  What I don't see or isn't in the scope of hdf5:
+
+*  The data type of the spectrum.
+*  The spectrum type.
+*  X parameter ids  (array)
+*  Y parameters ids (array).
+*  Xaxis limits
+*  YAxis limits
+
+These can be attributes of the contents data-set.
