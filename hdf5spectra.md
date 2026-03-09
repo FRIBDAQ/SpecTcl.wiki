@@ -13,8 +13,8 @@ root
       + Xaxis attribute (low, high bins).
       + Yaxis attribute (low, hig bins) ... if 2d underlying storage.
       + Gate-name attribute - name of gate set on spectrum.
-    \ "xparameter" data set - vector of parameter names for x axis.
-    \ "yparameter"  data set - vector of parameter names for y axis.
+    \ "xparameters" data set - vector of parameter names for x axis.
+    \ "yparameters"  data set - vector of parameter names for y axis.
     \ "metadata" data set - vector<string,string> (name value pairs).
    
 ```
