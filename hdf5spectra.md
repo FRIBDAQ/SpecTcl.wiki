@@ -7,18 +7,18 @@ Several spectra can be written to one hdf5 file (swrite -format hdf5 fname spec1
 ```
 root
    \ Spectrum group1 (name is spectrum name).
+     +  Attribute - spectrum type
+     +  Attribute - data type.
     \  "contents" data set has the data from the spectrum.
-    
+      + Xaxis attribute (low, high bins).
+      + Yaxis attribute (low, hig bins) ... if 2d underlying storage.
+      + Gate-name attribute - name of gate set on spectrum.
+    \ "xparameter" data set - vector of parameter names for x axis.
+    \ "yparameter"  data set - vector of parameter names for y axis.
+    \ "metadata" data set - vector<string,string> (name value pairs).
+   
 ```
 
 As we flesh out how to stor parameters, metadata and so on, there will be more stuff added to the above.
 The spectrum contents will need to have attributes so that we know how to restore it.  Note that the dimensionality and the dimensions can be gotten directly from the data set.  What I don't see or isn't in the scope of hdf5:
 
-*  The data type of the spectrum.
-*  The spectrum type.
-*  X parameter ids  (array)
-*  Y parameters ids (array).
-*  Xaxis limits
-*  YAxis limits
-
-These can be attributes of the contents data-set.
