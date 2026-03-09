@@ -16,6 +16,7 @@ root
     \ "xparameters" data set - vector of parameter names for x axis.
     \ "yparameters"  data set - vector of parameter names for y axis.
     \ "metadata" data set - vector<string,string> (name value pairs).
+      this is written as an [n][2] array where 0 is the name, and 1 the value of metadata[i].
    
 ```
 
